@@ -1,0 +1,53 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+  background-image: url(./assets/pexels-photo-3877434.jpeg);
+  height: 100vh;
+  width: 100vw;
+  background-size:cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#container{
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 275px;
+  gap: 20px;
+}
+
+#heading{
+  font-size: 60px;
+  font-family: "Share Tech", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  text-shadow: rgb(116, 16, 16) 2px 2px 5px;
+}
+
+#btn{
+  padding: 15px 25px;
+  border-radius: 12px;
+  border: none;
+  background-color: rgb(153, 32, 32);
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: black 6px 6px 10px;
+  transition: all 0.2s ease;
+  font-family: "Share Tech", sans-serif;
+}
+
+#btn:hover{
+  background-color: rgb(156, 47, 47);
+  cursor: pointer;
+  scale: 1.05;
+}
